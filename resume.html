@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b2c">
+  <meta name="description" content="Резюме Богдана Реньго — Python Backend Developer (FastAPI, PostgreSQL, SQLAlchemy 2.0, Docker)">
+  <title>Резюме — Богдан Реньго | Python Backend Developer</title>
+  <style>
+    :root {
+      --ink: #17263a;
+      --muted: #5a6d82;
+      --line: #dbe4eb;
+      --mint: #148b7b;
+      --paper: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #eff3f7;
+      color: var(--ink);
+      font: 14px/1.55 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    }
+    .toolbar {
+      max-width: 900px;
+      margin: 22px auto 12px;
+      padding: 0 24px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .toolbar-right { display: flex; gap: 10px; flex-wrap: wrap; }
+    .toolbar a, .toolbar button {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fff;
+      padding: 10px 14px;
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .toolbar button { background: #132338; color: #fff; border-color: #132338; }
+    .page {
+      max-width: 900px;
+      margin: 0 auto 28px;
+      padding: 44px 52px;
+      background: #fff;
+      border: 1px solid #e2e8ef;
+      border-radius: 18px;
+      box-shadow: 0 14px 40px #16273a0c;
+    }
+    .header { border-bottom: 2px solid var(--ink); padding-bottom: 18px; }
+    .name { font-size: 32px; line-height: 1.1; letter-spacing: -.04em; margin: 0; text-transform: uppercase; }
+    .role { font-size: 16px; font-weight: 800; color: var(--mint); margin: 6px 0 10px; }
+    .contacts { display: flex; flex-wrap: wrap; gap: 8px 16px; color: var(--muted); font-size: 12px; }
+    .contacts a { color: var(--ink); font-weight: 600; text-decoration: none; }
+    .contacts a:hover { color: var(--mint); }
+    .section { margin-top: 22px; }
+    .section h2 {
+      font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mint);
+      margin: 0 0 10px; border-bottom: 1px solid var(--line); padding-bottom: 4px;
+    }
+    .section p { margin: 0; color: #2c3e50; font-size: 13px; }
+    .skills { display: grid; grid-template-columns: 135px 1fr; gap: 6px 14px; font-size: 12.5px; }
+    .skills b { color: #17263a; }
+    .jobtop { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; align-items: baseline; margin-top: 10px; }
+    .jobtop strong { font-size: 14px; color: #0f1e30; }
+    .date { font-size: 11.5px; font-weight: 700; color: var(--muted); }
+    .project { margin-top: 12px; }
+    .project-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .project h3 { font-size: 13px; margin: 0; color: #17263a; }
+    .project a { color: var(--mint); font-size: 11px; font-weight: 700; text-decoration: none; }
+    .project ul { margin: 4px 0 0; padding-left: 18px; color: #2c3e50; font-size: 12.5px; }
+    .project li { margin: 3px 0; }
+    .education { display: flex; justify-content: space-between; gap: 12px; font-size: 12.5px; }
+    .small { font-size: 12px; color: var(--muted); }
+    .footer {
+      margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--line); color: #7b8a9b;
+      font-size: 11px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    }
+    @media (max-width: 650px) {
+      .toolbar { margin-top: 12px; padding: 0 12px; }
+      .page { margin: 0 10px 18px; padding: 24px 18px; border-radius: 14px; }
+      .name { font-size: 26px; }
+      .skills { grid-template-columns: 1fr; gap: 2px; }
+      .skills span { margin-bottom: 6px; }
+    }
+    @page { size: A4; margin: 10mm 12mm; }
+    @media print {
+      body { background: #fff; font-size: 9.5pt; }
+      .toolbar { display: none !important; }
+      .page { max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+      .header { padding-bottom: 10px; }
+      .section { margin-top: 12px; }
+      .project { break-inside: avoid; }
+      .name { font-size: 22pt; }
+      .role { font-size: 11pt; }
+      .footer { margin-top: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">← Назад на визитку</a>
+    <div class="toolbar-right">
+      <button onclick="window.print()">Печать / Сохранить в PDF ↗</button>
+    </div>
+  </div>
+  <main class="page">
+    <header class="header">
+      <h1 class="name">Богдан Реньго</h1>
+      <p class="role">Python Backend Developer (FastAPI / PostgreSQL / SQLAlchemy 2.0 / Docker)</p>
+      <div class="contacts">
+        <a href="tel:+79155263440">+7 (915) 526-34-40</a>
+        <a href="mailto:b95rengo@gmail.com">b95rengo@gmail.com</a>
+        <a href="https://t.me/bodya_95" target="_blank" rel="noopener">Telegram: @bodya_95</a>
+        <a href="https://github.com/Bogdan-95" target="_blank" rel="noopener">github.com/Bogdan-95</a>
+      </div>
+    </header>
+    <section class="section">
+      <h2>Профессиональный профиль</h2>
+      <p><strong>Python Backend Developer.</strong> Специализируюсь на разработке асинхронных веб-сервисов и REST API на <strong>FastAPI</strong>, проектировании реляционных БД (<strong>PostgreSQL, SQLAlchemy 2.0, Alembic</strong>), реализации фоновых воркеров и интеграции внешних API. Реализую конкурентно-безопасные очереди задач в PostgreSQL (<code>SELECT ... FOR UPDATE SKIP LOCKED</code>), потоковую обработку файлов без перегрузки RAM и покрываю логику автотестами (<code>pytest</code>, <code>unittest.mock</code>, <code>TestClient</code>).</p>
+    </section>
+    <section class="section">
+      <h2>Технический стек</h2>
+      <div class="skills">
+        <b>Backend & API</b>
+        <span>Python 3.11–3.12, FastAPI, REST API, Pydantic v2, Dependency Injection, фоновые воркеры, ООП, Type Hints</span>
+        <b>Базы данных</b>
+        <span>PostgreSQL 16, SQLAlchemy 2.0 (ORM & Core), Alembic, SQL, SQLite, Peewee, индексы, транзакции и блокировки</span>
+        <b>Async & HTTP</b>
+        <span>asyncio, httpx (Connection Pooling), aiohttp, aiogram 3, Tenacity (retries / backoff), внешние REST API</span>
+        <b>Тесты и DevOps</b>
+        <span>pytest, FastAPI TestClient, unittest.mock, Docker, Docker Compose, Linux (WSL2), Bash, Git, GitHub Actions (CI), Ruff</span>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Опыт разработки (Python Backend)</h2>
+      <div class="jobtop">
+        <strong>Python Backend Developer — проектная разработка</strong>
+        <span class="date">Май 2025 — настоящее время</span>
+      </div>
+      <div class="project">
+        <div class="project-head">
+          <h3>1. Content Factory — REST API и очередь задач генерации изображений</h3>
+          <a href="https://github.com/Bogdan-95/content-factory-console" target="_blank" rel="noopener">github.com/Bogdan-95/content-factory-console</a>
+        </div>
+        <ul>
+          <li><strong>REST API:</strong> Сервис на FastAPI и Pydantic v2 для постановки задач на генерацию изображений (ComfyUI) и отслеживания статусов.</li>
+          <li><strong>PostgreSQL Queue:</strong> Атомарный захват задач в PostgreSQL 16 (SQLAlchemy 2.0) через <code>SELECT ... FOR UPDATE SKIP LOCKED</code>.</li>
+          <li><strong>Worker:</strong> Отдельный процесс на httpx и Tenacity: пул соединений, таймауты, экспоненциальные повторы. Сейчас добавляю lease/heartbeat и перевожу очередь на Redis.</li>
+          <li><strong>Docker & CI:</strong> Alembic, Docker Compose, GitHub Actions (Ruff и pytest).</li>
+        </ul>
+      </div>
+      <div class="project">
+        <div class="project-head">
+          <h3>2. Quote Showcase — потоковый импорт каталога</h3>
+          <a href="https://github.com/Bogdan-95/quote-showcase" target="_blank" rel="noopener">github.com/Bogdan-95/quote-showcase</a>
+        </div>
+        <ul>
+          <li><strong>Streaming:</strong> Построчная загрузка JSON до 110 МБ без выгрузки файла в RAM.</li>
+          <li><strong>Кэш:</strong> LRU 512 КБ, TTL 15 сек, защита конкурентных запросов через asyncio.Lock, тесты pytest.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <div class="project-head">
+          <h3>3. Daily Horoscope — Telegram-сервис</h3>
+          <a href="https://github.com/Bogdan-95/horoscope-bot" target="_blank" rel="noopener">github.com/Bogdan-95/horoscope-bot</a>
+        </div>
+        <ul>
+          <li>Бот на aiogram 3 с планировщиком по часовым поясам, Docker, работал на облачном сервере около 3 месяцев.</li>
+          <li>Внешние API с таймаутом и fallback, подписки в SQLite, ротация бэкапа.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <div class="project-head">
+          <h3>4. Speed Measurer и City Expert</h3>
+          <span>
+            <a href="https://github.com/Bogdan-95/internet-speed-measurer" target="_blank" rel="noopener">Speed Measurer</a> ·
+            <a href="https://github.com/Bogdan-95/CityExpert_bot" target="_blank" rel="noopener">City Expert</a>
+          </span>
+        </div>
+        <ul>
+          <li>CLI замера скорости: потоковое чтение и 28 unit-тестов на unittest.mock без реальной сети.</li>
+          <li>City Expert: поиск локаций через Google Places API, SQLite, Peewee, избранное и история запросов.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Образование и языки</h2>
+      <div class="education">
+        <div>
+          <strong>Белгородский государственный аграрный университет имени В.Я. Горина</strong>
+          <div class="small">Высшее (бакалавриат), 2023 · Агроинженерия</div>
+        </div>
+      </div>
+      <div class="education" style="margin-top:8px">
+        <div>
+          <strong>Курс «Python-разработчик» (Skillbox), 2025</strong>
+          <div class="small">FastAPI, PostgreSQL, SQLAlchemy 2.0, asyncio, Docker, pytest. Русский — родной. Английский — A2, техническое чтение.</div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <span>Богдан Реньго · Python Backend Developer</span>
+      <span>github.com/Bogdan-95 · @bodya_95 · b95rengo@gmail.com</span>
+    </footer>
+  </main>
+</body>
+</html>
